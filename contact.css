@@ -3,7 +3,16 @@
     background: #fff;
     text-align: center;
     margin-top: 40px;
+    width: 500px;
      
+}
+.contactsection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 50px;
+    padding-top: 50px;
 }
 .contact h1{
     padding-bottom: 40px;
@@ -35,5 +44,78 @@
     border-radius: 5px;
     cursor: pointer;
 }
+.contactbox i{
+    font-size: 35px;
+    color: #2563eb;
 
+}
+.contactbox{
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+ 
+    gap: 10px;
+    padding: 20px;
+    
+}
+.bannerbtn1 {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    /* background-color: #2563eb; */
+    /* blue-600 */
+    background-color: whitesmoke;
+    color: var(--primary-color);
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
 
+.bannerbtn1:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+    border:1px solid white;
+    /* blue-700 */
+}
+.bannerbtn2{
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    /* background-color: #2563eb; */
+    /* blue-600 */
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid white;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bannerbtn2:hover {
+    background-color: var(--primary-color);
+    color: white;
+    /* blue-700 */
+}
+#bannercontainer h1{
+    font-size: 45px;
+    font-weight: 700;
+}
+
+@media (max-width:768px) {
+    .contact{
+        width: 320px;
+    }
+    .contactsection{
+        flex-direction: column;
+    }
+    #bannercontainer h1{
+        font-size: 30px;
+    }
+    #bannercontainer h2{
+        font-size: 20px;
+    }
+    
+}
